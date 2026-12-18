@@ -1,0 +1,212 @@
+/* Step 1: Basic Page Design */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Step 2: Main Container */
+
+.login-container {
+    width: 92%;
+    max-width: 1100px;
+    min-height: 500px;
+    margin: 35px auto;
+    display: flex;
+    overflow: hidden;
+    border-radius: 5px;
+    background: #ead8fa;
+}
+
+/* Step 3: Left Section */
+
+.left-section {
+    width: 55%;
+    padding: 30px;
+
+    background-image:
+        linear-gradient(rgba(225, 200, 250, 0.25),
+                        rgba(225, 200, 250, 0.25)),
+        url("images/college.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Step 4: Logo Design */
+
+.logo h1 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: #35006b;
+}
+
+.logo p {
+    color: #35006b;
+    margin-top: 5px;
+}
+
+/* Step 5: Welcome Section */
+
+.welcome {
+    margin-top: 60px;
+}
+
+.welcome h1 {
+    font-size: 32px;
+    color: #35006b;
+}
+
+.welcome p {
+    font-size: 16px;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    color: #35006b;
+}
+
+/* Step 6: Feature Cards */
+
+.features {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.feature-card {
+    flex: 1;
+    padding: 15px 5px;
+    text-align: center;
+    background-color: #ffffff;
+    border-radius: 18px;
+    color: #35006b;
+}
+
+.feature-card h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Step 7: Right Section */
+
+.right-section {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Step 8: Login Box */
+
+.login-box {
+    width: 100%;
+    max-width: 430px;
+    padding: 25px 20px;
+    background-color: white;
+    border-radius: 20px;
+}
+
+.login-box h1 {
+    font-size: 25px;
+    color: #35006b;
+}
+
+.login-box > p {
+    color: #35006b;
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+}
+
+/* Step 9: Input Fields */
+
+input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    border: 2px solid #a33be8;
+    border-radius: 30px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #35006b;
+}
+
+/* Step 10: Forgot Password */
+
+.forgot {
+    display: block;
+    text-align: right;
+    color: #35006b;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Step 11: Login Button */
+
+.login-box form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #35006b;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-box form button:hover {
+    background-color: #5700a0;
+}
+
+/* Step 12: OR Section */
+
+.or {
+    text-align: center;
+    margin: 15px 0;
+    color: #35006b;
+}
+
+/* Step 13: Google Button */
+
+.google-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: white;
+    border: 2px solid #a33be8;
+    border-radius: 30px;
+    font-size: 15px;
+    color: #35006b;
+    cursor: pointer;
+}
+
+/* Step 14: Sign Up */
+
+.signup {
+    text-align: center;
+    font-size: 11px;
+    margin-top: 15px;
+}
+
+.signup a {
+    color: #35006b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
